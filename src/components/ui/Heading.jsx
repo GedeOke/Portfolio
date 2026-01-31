@@ -1,3 +1,5 @@
+import PropTypes from 'prop-types';
+
 export default function Heading({title,description}){
     return(
         <div className="text-center space-y-3">
@@ -6,3 +8,8 @@ export default function Heading({title,description}){
         </div>
     )
 }
+
+Heading.propTypes = {
+  title: PropTypes.string.isRequired,
+  description: PropTypes.string.isRequired,
+};

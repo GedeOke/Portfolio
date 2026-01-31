@@ -1,3 +1,5 @@
+import PropTypes from 'prop-types';
+
 export default function CardCertificate({image}){
     return(
         <div className="shadow-lg hover:scale-105 transition">
@@ -5,3 +7,7 @@ export default function CardCertificate({image}){
         </div>
     )
 }
+
+CardCertificate.propTypes = {
+  image: PropTypes.string.isRequired,
+};

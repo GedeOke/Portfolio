@@ -1,6 +1,5 @@
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
-import Aos from "aos";
 import "aos/dist/aos.css";
 import Heading from "./Heading";
 import CardCertificate from "./CardCertificate";

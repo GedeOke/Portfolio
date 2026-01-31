@@ -1,4 +1,6 @@
 import { FaArrowRight } from "react-icons/fa";
+import PropTypes from 'prop-types';
+
 export default function CardProject({image,title,description,link,tech1,tech2="",tech3=""}){
     return(
         <div className="bg-slate-800 rounded-xl overflow-hidden">
@@ -20,3 +22,13 @@ export default function CardProject({image,title,description,link,tech1,tech2=""
         </div>
     )
 }
+
+CardProject.propTypes = {
+  image: PropTypes.string.isRequired,
+  title: PropTypes.string.isRequired,
+  description: PropTypes.string.isRequired,
+  link: PropTypes.string.isRequired,
+  tech1: PropTypes.string.isRequired,
+  tech2: PropTypes.string,
+  tech3: PropTypes.string,
+};
