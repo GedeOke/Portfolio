@@ -1,4 +1,6 @@
 
+import PropTypes from 'prop-types';
+
 export default function CardAbout({Icon,title,description,colorIcon}){
     return(
         <div className="bg-slate-800 px-10 py-5 rounded-xl space-y-2">
@@ -10,3 +12,10 @@ export default function CardAbout({Icon,title,description,colorIcon}){
         </div>
     )
 }
+
+CardAbout.propTypes = {
+  Icon: PropTypes.elementType.isRequired,
+  title: PropTypes.string.isRequired,
+  description: PropTypes.string.isRequired,
+  colorIcon: PropTypes.string.isRequired,
+};

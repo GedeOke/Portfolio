@@ -1,3 +1,5 @@
+import PropTypes from 'prop-types';
+
 export default function Button({ download = false }) {
   const handleClick = () => {
     if (download) {
@@ -26,3 +28,7 @@ export default function Button({ download = false }) {
     </button>
   );
 }
+
+Button.propTypes = {
+  download: PropTypes.bool,
+};
